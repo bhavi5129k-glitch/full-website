@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photolab - Cart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700;6..96,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <nav class="navbar">
+      <a href="index.html">HOME</a>
+      <a href="gallery.html">GALLERY</a>
+      <a href="explore.html">EXPLORE</a>
+      <a href="cart.html" class="active">CART</a>
+      <a href="contact.html">CONTACT US</a>
+    </nav>
+
+    <section class="bookings-box">
+      <div class="bookings-header">
+        <h2>YOUR BOOKINGS:</h2>
+      </div>
+
+      <div class="bookings-body">
+        <div class="service-row">
+          <div class="service-info">
+            <div class="service-header">
+              <span class="service-title-pill">Studio (White Background)</span>
+              <span class="service-price-pill">$45</span>
+            </div>
+            <p>The standard for e-commerce. This style eliminates distractions, showing the product clearly and accurately. It's often required by major marketplaces like Amazon.<br><strong>Best for:</strong> Standard online storefronts, marketplace listings, and creating clean, consistent catalogs.<br><strong>Customer Benefit:</strong> Provides a clear, uncluttered view of exactly what they are buying.</p>
+          </div>
+          <div class="service-media">
+            <img src="images/image 13.jpg" alt="Studio White Background">
+            <button type="button" class="remove-pill">REMOVE &#128465;</button>
+          </div>
+        </div>
+
+        <div class="service-row">
+          <div class="service-info">
+            <div class="service-header">
+              <span class="service-title-pill">Flat Lay Photography</span>
+              <span class="service-price-pill">$80</span>
+            </div>
+            <p>Items are arranged on a flat surface and shot from directly above. This is highly stylized and often includes complementary props to set a specific mood or theme.<br><strong>Best for:</strong> Instagram grids, blog headers, and showcasing curated collections or bundled products.<br><strong>Customer Benefit:</strong> Offers a visually striking, aesthetic layout that highlights the relationship between multiple items.</p>
+          </div>
+          <div class="service-media">
+            <img src="images/image 19.jpg" alt="Flat Lay Photography">
+            <button type="button" class="remove-pill">REMOVE &#128465;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-form-section">
+      <div class="form-banner">
+        KINDLY FILL THE FORM TO CONFIRM THE BOOKINGS
+      </div>
+
+      <form class="booking-form" action="contact.html">
+        <div class="form-field">
+          <label for="client-name">NAME</label>
+          <input type="text" id="client-name" name="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="client-phone">PHONE<br>NO.</label>
+          <input type="tel" id="client-phone" name="phone" required>
+        </div>
+
+        <div class="form-field">
+          <label for="client-website">WEBSITE(<br>OPTIONAL)</label>
+          <input type="text" id="client-website" name="website">
+        </div>
+
+        <div class="form-field">
+          <label for="client-budget">BUDGET(<br>APPROX.)</label>
+          <input type="text" id="client-budget" name="budget">
+        </div>
+
+        <div class="form-submit-row">
+          <button type="submit" class="confirm-btn">CONFIRM BOOKING</button>
+        </div>
+      </form>
+    </section>
+
+    <footer class="site-footer">
+      <hr>
+      <p>Copyright 2026 &copy; photolab. Ltd. All rights reserved.</p>
+    </footer>
+  </div>
+
+</body>
+</html>

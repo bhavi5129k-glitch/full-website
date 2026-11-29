@@ -1,0 +1,841 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.page-wrapper {
+  width: 90%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+  margin-bottom: 42px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 19px;
+  letter-spacing: 0.4px;
+  display: inline-block;
+  transform: scaleY(1.35);
+  padding: 6px 38px;
+  border-radius: 25px;
+  white-space: nowrap;
+}
+
+.navbar a.active {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 28px;
+}
+
+.hero-image {
+  width: 39%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 265px;
+  object-fit: cover;
+  border-radius: 22px;
+  display: block;
+}
+
+.hero-quote {
+  width: 56%;
+  height: 215px;
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 22px;
+  padding: 24px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-quote p {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 1.4;
+  text-align: center;
+  transform: scaleY(1.3);
+}
+
+.why-us {
+  margin-bottom: 40px;
+}
+
+.why-us h2 {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 17px;
+  letter-spacing: 0.3px;
+  display: inline-block;
+  transform: scaleY(1.3);
+  margin-bottom: 10px;
+}
+
+.why-us p {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15.5px;
+  line-height: 1.45;
+  color: #1a1a1a;
+  text-align: justify;
+}
+
+.testimonial-banner {
+  width: 100%;
+  background-color: #000000;
+  color: #ffffff;
+  padding: 32px 45px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 45px;
+  margin-bottom: 50px;
+}
+
+.testimonial-left {
+  width: 230px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.customer-photo {
+  width: 165px;
+  height: 175px;
+  border: 2.5px solid #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.customer-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.customer-badge {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 12px;
+  line-height: 1.3;
+  text-align: center;
+  padding: 8px 16px;
+  border-radius: 18px;
+  width: 225px;
+}
+
+.testimonial-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-right h2 {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: 0.4px;
+  text-align: center;
+  transform: scaleY(1.3);
+  margin-bottom: 20px;
+  padding-right: 45px;
+}
+
+.testimonial-quote-row {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.testimonial-quote-row p {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15px;
+  line-height: 1.48;
+  text-align: right;
+  color: #f2f2f2;
+}
+
+.arrow-circle {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border: 1.5px solid #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.stars {
+  color: #f5e018;
+  font-size: 26px;
+  letter-spacing: 10px;
+  text-align: right;
+  padding-right: 50px;
+  margin-top: 16px;
+}
+
+.experience-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 50px;
+  padding: 0 25px;
+}
+
+.experience-title {
+  width: 38%;
+  text-align: center;
+}
+
+.experience-title h2 {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 1.25;
+  color: #000000;
+  transform: scaleY(1.4);
+}
+
+.experience-bars {
+  width: 56%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.bar-track {
+  position: relative;
+  width: 100%;
+  height: 30px;
+  background-color: #d6d0cf;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 14px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: #9e9392;
+  border-radius: 15px;
+}
+
+.fill-creativity {
+  width: 100%;
+}
+
+.fill-idea {
+  width: 100%;
+}
+
+.fill-execution {
+  width: 100%;
+}
+
+.fill-timely {
+  width: 100%;
+}
+
+.bar-label {
+  position: relative;
+  z-index: 1;
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 12px;
+  color: #1a1a1a;
+  transform: scaleY(1.25);
+}
+
+.about-box {
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 22px;
+  padding: 36px 42px 42px 42px;
+  margin-bottom: 38px;
+}
+
+.about-box h2 {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 18px;
+  letter-spacing: 0.4px;
+  display: inline-block;
+  transform: scaleY(1.3);
+  margin-bottom: 24px;
+  padding-left: 16px;
+}
+
+.about-box p {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15px;
+  line-height: 1.48;
+  color: #f2f2f2;
+  text-align: justify;
+}
+
+.gallery-grid {
+  width: 100%;
+  margin: 0 auto 38px auto;
+}
+
+.gallery-top {
+  display: flex;
+  gap: 0;
+  align-items: stretch;
+}
+
+.gallery-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-col img,
+.gallery-col video {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.col-left {
+  width: 31%;
+}
+
+.left-top-split {
+  display: flex;
+  width: 100%;
+  height: 195px;
+}
+
+.left-top-split video {
+  width: 50%;
+  height: 195px;
+  object-fit: cover;
+}
+
+.left-top-split img {
+  width: 50%;
+  height: 195px;
+  object-fit: cover;
+}
+
+.left-item-2 {
+  height: 165px;
+}
+
+.left-item-3 {
+  height: 230px;
+}
+
+.left-item-4 {
+  height: 195px;
+}
+
+.col-mid {
+  width: 24%;
+}
+
+.mid-item-1 {
+  height: 220px;
+}
+
+.mid-item-2 {
+  height: 345px;
+  border-radius: 22px;
+}
+
+.mid-item-3 {
+  height: 220px;
+}
+
+.col-right {
+  width: 45%;
+}
+
+.col-right video {
+  height: 300px;
+}
+
+.col-right img {
+  height: 485px;
+}
+
+.gallery-middle {
+  display: flex;
+  width: 100%;
+}
+
+.mid-left {
+  width: 55%;
+}
+
+.mid-left video {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.mid-right {
+  width: 45%;
+}
+
+.mid-right img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-bottom {
+  width: 100%;
+}
+
+.gallery-bottom video {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-cta {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.book-btn {
+  display: inline-block;
+  background-color: #000000;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  padding: 14px 48px;
+  border-radius: 30px;
+  transform: scaleY(1.25);
+}
+
+.explore-list {
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+  margin-bottom: 45px;
+  padding: 0 20px;
+}
+
+.service-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 55px;
+}
+
+.service-info {
+  width: 60%;
+}
+
+.service-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.service-title-pill {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 16.5px;
+  letter-spacing: 0.4px;
+  padding: 9px 44px 9px 26px;
+  border-radius: 24px;
+  width: 390px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.service-price-pill {
+  background-color: #cbc4c3;
+  color: #000000;
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 14.5px;
+  padding: 4px 24px;
+  border-radius: 24px;
+  margin-left: -26px;
+  position: relative;
+  z-index: 2;
+}
+
+.service-info p {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 14.5px;
+  line-height: 1.48;
+  color: #1a1a1a;
+  padding-left: 16px;
+}
+
+.service-media {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-media > img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.book-now-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #000000;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 0.6px;
+  padding: 9px 38px;
+  border-radius: 22px;
+  width: 82%;
+  white-space: nowrap;
+}
+
+.btn-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  filter: invert(1);
+}
+
+.site-footer {
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+.site-footer hr {
+  border: none;
+  border-top: 1px solid #8c8c8c;
+  margin-bottom: 16px;
+}
+
+.site-footer p {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 14.5px;
+  color: #1a1a1a;
+}
+.bookings-box {
+  border: 1px solid #8c8c8c;
+  margin-bottom: 34px;
+}
+
+.bookings-header {
+  background-color: #9e9392;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px 20px;
+}
+
+.bookings-header h2 {
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: 0.6px;
+  display: inline-block;
+  transform: scaleY(1.35);
+}
+
+.bookings-body {
+  padding: 32px 30px 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.remove-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 0.6px;
+  padding: 9px 38px;
+  border-radius: 22px;
+  width: 82%;
+  white-space: nowrap;
+}
+
+.booking-form-section {
+  margin-bottom: 50px;
+}
+
+.form-banner {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 16.5px;
+  letter-spacing: 0.6px;
+  text-align: center;
+  padding: 15px 24px;
+  border-radius: 14px;
+  margin-bottom: 32px;
+}
+
+.booking-form {
+  width: 82%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-field {
+  display: flex;
+  align-items: flex-end;
+  gap: 28px;
+}
+
+.form-field label {
+  width: 115px;
+  flex-shrink: 0;
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 15px;
+  line-height: 1.25;
+  color: #1a1a1a;
+}
+
+.form-field input {
+  flex: 1;
+  border: none;
+  border-bottom: 1px solid #999999;
+  padding: 6px 4px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 15.5px;
+  color: #000000;
+  background: transparent;
+  outline: none;
+}
+
+.form-submit-row {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.confirm-btn {
+  background-color: #000000;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-family: 'Bodoni Moda', Georgia, serif;
+  font-weight: 900;
+  font-size: 19px;
+  letter-spacing: 0.6px;
+  padding: 11px 56px;
+  border-radius: 14px;
+  transform: scaleY(1.2);
+}
+.contact-card {
+  background-color: #f6f6f6;
+  padding: 46px 42px 36px 56px;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 36px;
+}
+
+.contact-left {
+  width: 45%;
+}
+
+.contact-left h1 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 30px;
+  color: #1a1a1a;
+  margin-bottom: 32px;
+  margin-left: -14px;
+}
+
+.contact-block {
+  margin-bottom: 24px;
+}
+
+.contact-block h3 {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 16.5px;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-left: 34px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  font-size: 13.5px;
+  color: #1a1a1a;
+}
+
+.phone-badge {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  width: 22px;
+  height: 22px;
+  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+}
+
+.mail-icon {
+  font-size: 20px;
+  color: #1a1a1a;
+  line-height: 1;
+}
+
+.studio-address {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: #262626;
+  margin-bottom: 18px;
+}
+
+.map-box {
+  width: 310px;
+  height: 185px;
+  border: 1px solid #666666;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.14);
+  overflow: hidden;
+  background-color: #e6e6e6;
+}
+
+.map-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.contact-right {
+  width: 50%;
+  padding-top: 24px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.contact-group label {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 12px;
+  color: #262626;
+}
+
+.contact-group input {
+  width: 100%;
+  height: 36px;
+  background-color: #ffffff;
+  border: 1px solid #ebebeb;
+  padding: 6px 10px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-group textarea {
+  width: 100%;
+  height: 215px;
+  background-color: #ffffff;
+  border: 1px solid #ebebeb;
+  padding: 10px;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 14px;
+  resize: vertical;
+  outline: none;
+}
+
+.contact-submit-btn {
+  width: 100%;
+  background-color: #9e9392;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-weight: bold;
+  font-size: 12.5px;
+  padding: 10px 20px;
+  margin-top: 2px;
+}
